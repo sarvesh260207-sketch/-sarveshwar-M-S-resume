@@ -164,6 +164,8 @@ These are the tools I use in my current building and experimentation workflow â€
 <a href="https://cloudinary.com/"><img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" /></a>
 <a href="https://www.sarvam.ai/"><img src="https://img.shields.io/badge/Sarvam%20AI-0B7A75?style=for-the-badge&logo=ai&logoColor=white" alt="Sarvam AI" /></a>
 <a href="https://www.exotel.com/"><img src="https://img.shields.io/badge/Exotel-ED6A25?style=for-the-badge&logo=phone&logoColor=white" alt="Exotel" /></a>
+<a href="https://lovable.dev/"><img src="https://img.shields.io/badge/Lovable-FF4F8B?style=for-the-badge&logo=heart&logoColor=white" alt="Lovable" /></a>
+<a href="https://replit.com/"><img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit" /></a>
 
 </div>
 
