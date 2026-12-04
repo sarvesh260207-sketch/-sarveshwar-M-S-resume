@@ -31,29 +31,20 @@ Understanding the problem → Defining the opportunity → Designing the product
 
 I don't see business and technology as separate interests. I see product management as the connection between them.
 
-🔗 The Product Thinking Behind My Work
+## 🔗 How I Think About Building Products
 
-<div align="center">flowchart TD
-    A["📊 BUSINESS & MARKET UNDERSTANDING"]
-    B["🔍 USER PROBLEM DISCOVERY"]
-    C["💡 PRODUCT STRATEGY & VALUE PROPOSITION"]
-    D["📋 REQUIREMENTS & USER JOURNEYS"]
-    E["⚙️ AI, TECHNOLOGY & WORKFLOWS"]
-    F["🚀 PRODUCT EXECUTION"]
-    G["📈 VALIDATION & ITERATION"]
+I connect commercial understanding with product decisions and technical execution. Each stage answers a different question: where is the opportunity, who has the problem, what value should the product create, how should it work, and how will we learn whether it works?
 
-    A --> B --> C --> D --> E --> F --> G
-    G -. Learn and improve .-> B
+<div align="center">
 
-    style A fill:#123B5D,color:#fff
-    style B fill:#164E63,color:#fff
-    style C fill:#3730A3,color:#fff
-    style D fill:#4338CA,color:#fff
-    style E fill:#166534,color:#fff
-    style F fill:#9A3412,color:#fff
-    style G fill:#713F12,color:#fff
+<img src="./assets/product-journey.svg" alt="Seven-stage product journey: understand, discover, define, design, build, execute and improve, with a feedback loop from improvement to discovery" width="100%" />
 
-</div>This is the approach I try to apply across my projects.
+**Understand → Discover → Define → Design → Build → Execute → Improve**
+
+</div>
+
+The loop matters: feedback and evidence send the process back to discovery, so the product can be refined instead of treating launch as the finish line.
+
 
 ---
 
@@ -104,7 +95,7 @@ Shared-Mobility & Ride-Sharing Platform
 
 <sub>MOBILITY · BUSINESS MODEL · PRODUCT STRATEGY</sub>
 
-<image-placeholder />The problem: Short-distance commuters may face high individual travel costs and limited options for coordinating compatible shared rides.
+The problem: Short-distance commuters may face high individual travel costs and limited options for coordinating compatible shared rides.
 
 The solution: A peer-to-peer commute cost-sharing platform concept focused on affordable, route-compatible shared travel.
 
