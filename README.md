@@ -1,309 +1,212 @@
-# -sarveshwar-M-S-resume
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,40:123B5D,100:2563EB&height=220&section=header&text=SARVESHWAR%20M%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PRODUCT%20THINKING%20%7C%20BUSINESS%20%7C%20AI%20%26%20TECHNOLOGY&descAlignY=60&descSize=16" width="100%" />Hey, I'm Sarveshwar! 👋
-
-I turn business problems into product concepts, workflows and technology-driven solutions.
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=780&lines=Aspiring+Product+Manager.;Business+understanding+meets+technology.;Exploring+AI-enabled+products+and+automation.;Building+with+curiosity.+Thinking+with+purpose." /><br/><a href="https://www.linkedin.com/in/sarveshwar-m-s-171b23304/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:sarvesh260207@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/sarvesh260207-sketch">
-<img src="https://img.shields.io/badge/GITHUB-My%20Projects-181717?style=for-the-badge&logo=github" />
-</a></div>---
-
-🧭 My Story: From Understanding Business to Building Products
-
-I'm a B.Com student at Madras Christian College, Chennai, aspiring to build a career in Product Management, particularly around AI-enabled products and digital solutions.
-
-Commerce introduced me to the business side of decision-making: markets, costs, value propositions, operations and commercial feasibility.
-
-But I became equally curious about the other side.
-
-How do we identify the right problem? How do we translate customer needs into product requirements? How can technology simplify complicated workflows? And how do we know whether a solution actually creates value?
-
-That curiosity led me towards product development, AI-assisted workflows, digital platforms and automation.
-
-I enjoy moving across the entire journey:
-
-Understanding the problem → Defining the opportunity → Designing the product → Building the solution → Evaluating the outcome.
-
-I don't see business and technology as separate interests. I see product management as the connection between them.
-
-## 🔗 How I Think About Building Products
-
-I connect commercial understanding with product decisions and technical execution. Each stage answers a different question: where is the opportunity, who has the problem, what value should the product create, how should it work, and how will we learn whether it works?
-
 <div align="center">
 
-<img src="./assets/product-journey.svg" alt="Seven-stage product journey: understand, discover, define, design, build, execute and improve, with a feedback loop from improvement to discovery" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Sarveshwar M S — Product strategy, business and AI-enabled products" width="100%" />
 
-**Understand → Discover → Define → Design → Build → Execute → Improve**
+# Hey, I'm Sarveshwar M S 👋
+
+### Aspiring Product Manager · Product Strategy · AI-Enabled Products
+
+I connect business understanding with product thinking and technology to explore practical solutions to real problems.
+
+<a href="https://www.linkedin.com/in/sarveshwar-m-s-171b23304/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:sarvesh260207@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/sarvesh260207-sketch"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
-The loop matters: feedback and evidence send the process back to discovery, so the product can be refined instead of treating launch as the finish line.
+---
 
+## 🧭 My story: business curiosity, product thinking, technology
+
+I'm a B.Com student at **Madras Christian College, Chennai**, aspiring to build a career in Product Management, particularly around AI-enabled products and digital solutions.
+
+Commerce gives me a foundation in markets, costs, business models, operations and commercial feasibility. My curiosity about technology has led me to experiment with digital products, AI-assisted workflows and automation.
+
+I enjoy connecting the two: understanding why a problem matters, shaping a solution around user needs, and exploring how technology can bring that solution to life.
+
+**My product-thinking loop:** understand the business → discover user needs → define the value → shape requirements → build → learn from feedback.
+
+## 🔎 How I approach product problems
+
+<div align="center">
+
+<img src="./assets/product-journey.svg" alt="Visual product journey: understand, discover, define, design, build, execute and improve, with a feedback loop" width="100%" />
+
+</div>
+
+This is a thinking framework, not a claim that every project has completed every stage. Some of my work is concept development; some is implementation; validation and measurable outcomes remain future work.
 
 ---
 
-🚀 Selected Product & Technology Projects
+## 🚀 Projects & experiments
 
-Each project represents a different part of the product-development journey.
+These projects explore different problems and product areas. They are presented as a collection rather than ranked as flagship projects.
 
-01. AGENT XEN
+### 🤖 Agent Xen — AI content logistics & social media automation
 
-Multi-Agent AI Content Logistics & Social Media Automation
+<div align="center">
+<img src="./assets/agent-xen-workflow.svg" alt="Agent Xen visual workflow architecture showing Google Drive ingestion, media classification, image and video processing, AI content generation and social platform publishing" width="100%" />
+</div>
 
-<sub>AI WORKFLOWS · AUTOMATION ARCHITECTURE · CONTENT OPERATIONS</sub>
+**Problem:** Publishing across social platforms can involve repetitive uploads, writing, image creation, thumbnail preparation and metadata work.
 
-The problem: Publishing content across multiple social platforms involves repetitive uploads, writing, image generation, thumbnail preparation and metadata management.
+**Concept and workflow:** Designed three connected automation flows:
+- Gemini generates trend-led LinkedIn post drafts in a personal writing style, with scheduled or trigger-based publishing.
+- ChatGPT generates a relevant image for LinkedIn publishing.
+- A Google Drive watcher identifies uploaded images or videos and routes them through media analysis, caption generation, thumbnail assembly and platform-specific publishing workflows.
 
-The idea: Establish an interconnected AI-assisted publishing pipeline that can analyse incoming media, generate content and route it to the appropriate publishing destination.
+**My contribution:** Conceptualised the workflow architecture and connected ingestion, AI analysis, content generation, routing and publishing.
 
-Workflow architecture:
+**Product lens:** Reusable content operations and reduced repetitive work. Time savings and engagement impact have not yet been quantified.
 
-flowchart TD
-    A["Google Drive Trigger"] --> B["Media Classification"]
-    B --> C{"Image or Video?"}
-    C -->|Image| D["Gemini Media Analysis"]
-    C -->|Video| E["Video Analysis"]
-    D --> F["Caption & Content Generation"]
-    E --> G["Caption & Thumbnail Assembly"]
-    F --> H["Platform Routing"]
-    G --> H
-    H --> I["LinkedIn / Instagram"]
-    H --> J["Instagram Reels / YouTube"]
-    K["Gemini Trend-led Post Generation"] --> L["ChatGPT Image Generation"]
-    L --> M["LinkedIn Publishing"]
+### 🛵 Zhoop — shared mobility & ride-sharing concept
 
-My contribution:
+<div align="center">
+<img src="./assets/project-zhoop.svg" alt="Zhoop shared mobility project icon" width="112" />
+</div>
 
-- Conceptualised the workflow architecture.
-- Connected media ingestion, AI analysis, content generation and routing.
-- Designed three connected automation flows.
-- Explored trigger-based and scheduled publishing.
+A peer-to-peer commute cost-sharing concept focused on affordable, route-compatible shared travel.
 
-Product perspective: Reducing manual content operations through reusable automation. Time savings and engagement improvements are yet to be measured.
+- Explored service positioning, ride-matching logic and user journeys.
+- Considered trust and safety features, pricing and operating workflows.
+- Developed the product concept, core requirements and business-model plan.
 
----
+**Validation to explore:** Match time, ride completion, occupancy and cost per trip.
 
-02. ZHOOP
+[Visit Zhoop](https://zhoop.online) · [Source repository](https://github.com/sarvesh260207-sketch/shared-ride-go)
 
-Shared-Mobility & Ride-Sharing Platform
+### 💪 PusclePRO — convenient whole-food protein concept
 
-<sub>MOBILITY · BUSINESS MODEL · PRODUCT STRATEGY</sub>
+<div align="center">
+<img src="./assets/project-pusclepro.svg" alt="PusclePRO nutrition product icon" width="112" />
+</div>
 
-The problem: Short-distance commuters may face high individual travel costs and limited options for coordinating compatible shared rides.
+A whole-food protein product concept positioned around convenience, preparation time and affordability.
 
-The solution: A peer-to-peer commute cost-sharing platform concept focused on affordable, route-compatible shared travel.
+- Explored the consumer problem and product positioning.
+- Defined a value proposition around speed, cost efficiency and convenience.
+- The current website proposition specifies 20g plant protein, 3-minute preparation and a ₹49 starting price.
 
-What I explored:
+These are product proposition details; market demand and product outcomes still require independent validation.
 
-- Service positioning and user journeys.
-- Ride-matching logic and pricing considerations.
-- Trust and safety requirements.
-- Operational workflows and business-model design.
+[Visit PusclePRO](https://pusclepro.shop) · [Source repository](https://github.com/sarvesh260207-sketch/pusclepro-web-launch)
 
-Product perspective: A product concept that needs pilot validation through ride completion, matching time, occupancy and cost-per-trip metrics.
+### 🧠 AI Career & Job-Readiness Platform — EdTech product concept
 
-🔗 "Visit Zhoop" (https://zhoop.online) · "Source repository" (https://github.com/sarvesh260207-sketch/shared-ride-go)
+<div align="center">
+<img src="./assets/project-skillbridge.svg" alt="AI career and skills project icon" width="112" />
+</div>
 
----
+An AI-assisted concept to help students connect career interests and existing skills with relevant job roles and employer requirements.
 
-03. PUSCLEPRO
+- Explored an ATS-focused CV maker.
+- Planned career-to-role guidance.
+- Considered essential-skills bridging courses.
+- Used Claude to shape the product concept and feature direction.
 
-Convenient Whole-Food Protein Product
+[Explore the project](https://github.com/sarvesh260207-sketch/skillbridge-live)
 
-<sub>CONSUMER PRODUCTS · MARKET GAPS · GO-TO-MARKET THINKING</sub>
+### 👗 SriJ Fashion — digital retail experience
 
-The problem: Consumers can face trade-offs between protein accessibility, convenience, preparation time and affordability.
+<div align="center">
+<img src="./assets/project-srijfashion.svg" alt="SriJ Fashion boutique project icon" width="112" />
+</div>
 
-The solution: A whole-food protein product concept positioned as a convenient alternative to fast food and protein powders.
+A boutique storefront project exploring digital brand presentation, product discovery, responsive design and customer experience.
 
-Product proposition:
+[Source repository](https://github.com/sarvesh260207-sketch/srijfashion)
 
-Attribute| Concept specification
-Protein| 20g plant protein
-Preparation| 3 minutes
-Starting price| ₹49
+### 🍰 Yummy Cake Shop — local business website
 
-My contribution:
+<div align="center">
+<img src="./assets/project-yummycakes.svg" alt="Yummy Cake Shop project icon" width="112" />
+</div>
 
-- Explored the market opportunity.
-- Developed product positioning.
-- Defined the value proposition.
-- Considered pricing and go-to-market direction.
+A digital storefront concept focused on product presentation, browsing and improving the online presence of a local cake business.
 
-Product perspective: Turning an identified consumer need into a clearly defined proposition. Market demand and product outcomes still require validation.
+[Visit website](https://yummycakesorg.vercel.app) · [Source repository](https://github.com/sarvesh260207-sketch/yummy-cake-shop)
 
-🔗 "Visit PusclePRO" (https://pusclepro.shop) · "Source repository" (https://github.com/sarvesh260207-sketch/pusclepro-web-launch)
+### 🏙️ Street Rider India — interactive game experiment
 
----
+<div align="center">
+<img src="./assets/project-streetrider.svg" alt="Street Rider India game project icon" width="112" />
+</div>
 
-04. AI CAREER & JOB-READINESS PLATFORM
+An interactive game-development experiment exploring gameplay and digital interaction.
 
-Connecting Career Interests With Employability Skills
+[Source repository](https://github.com/sarvesh260207-sketch/city-lane-survivor)
 
-<sub>EDTECH · AI-ENABLED PRODUCTS · USER-CENTRIC DESIGN</sub>
+### 🖥️ Web Studio Chrompet — digital services concept
 
-The problem: Students can struggle to connect their career interests and existing skills with relevant job roles and employer requirements.
+<div align="center">
+<img src="./assets/project-webstudio.svg" alt="Web Studio Chrompet project icon" width="112" />
+</div>
 
-The solution: An AI-assisted career and job-readiness platform concept.
+A digital-services project exploring how web experiences can help businesses strengthen their online presence.
 
-Product direction:
-
-- ATS-focused CV creation.
-- Career-to-role guidance.
-- Identification of essential skill gaps.
-- Skill-bridging learning pathways.
-
-My contribution: Structured the product concept, feature direction and user-focused problem framing, using Claude to explore and shape the solution.
-
-Product perspective: Helping users move from career uncertainty towards more structured preparation. Adoption and placement outcomes remain to be validated.
-
-🔗 "Explore SkillBridge" (https://github.com/sarvesh260207-sketch/skillbridge-live)
+[Source repository](https://github.com/sarvesh260207-sketch/chrompet-webcraft-studio)
 
 ---
 
-05. SRIJ FASHION
+## 🧰 Tools I use
 
-Digital Retail Experience
+These are the tools I use in my current building and experimentation workflow — not a claim of expertise in every technology category.
 
-<sub>RETAIL · CUSTOMER EXPERIENCE · WEB DEVELOPMENT</sub>
+<div align="center">
 
-Explored how a traditional fashion boutique can translate its identity into a premium digital shopping experience.
+<a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" /></a>
+<a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /></a>
+<a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+<a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" /></a>
+<a href="https://www.make.com/"><img src="https://img.shields.io/badge/Make.com-6D39E5?style=for-the-badge&logo=make&logoColor=white" alt="Make.com" /></a>
+<a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" /></a>
+<a href="https://cloudinary.com/"><img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" /></a>
 
-- Digital storefront development.
-- Brand identity and visual storytelling.
-- Responsive and mobile-first experience.
-- Product discovery and customer engagement.
+</div>
 
-🔗 "Project repository" (https://github.com/sarvesh260207-sketch/srijfashion)
+## 🏢 Experience
 
----
-
-06. YUMMY CAKE SHOP
-
-Digital Experience for a Local Business
-
-<sub>SMALL BUSINESS · DIGITAL COMMERCE · CUSTOMER JOURNEYS</sub>
-
-A website project focused on improving digital product discovery and the online presentation of a cake business.
-
-- Storefront and product presentation.
-- Responsive browsing experience.
-- Digital presence for a local business.
-
-🔗 "Visit website" (https://yummycakesorg.vercel.app) · "Project repository" (https://github.com/sarvesh260207-sketch/yummy-cake-shop)
-
----
-
-🏢 Experience & Execution
-
-Uproot Innovation
-
-HRM, Operations & Business Development | Operations Team
-
-<sub>JUNE 2026 – PRESENT</sub>
-
-Working in a student-centric organisation gave me exposure to the operational realities of executing initiatives and building partnerships.
-
-People & hiring
+### Uproot Innovation — HRM, Operations & Business Development
+**Operations Team · June 2026 – Present**
 
 - Manage hiring activities, including screening, candidate communication, interviews, selection and onboarding support.
+- Contribute to business development and operational improvements, including AI-assisted workflows.
+- Connect with colleges, student communities and campus representatives to develop collaboration opportunities.
+- Build institutional partnerships around student learning, events, projects and industry exposure.
+- Supported approximately 5–10 events and coordination across 3–5 teams.
 
-Business development
+This experience has strengthened my understanding of stakeholder alignment, execution, communication and operational problem-solving.
 
-- Connect with colleges, student communities and campus representatives.
-- Explore institutional collaboration opportunities.
-- Understand student and institutional needs to shape mutually beneficial engagements.
+## 🎓 Education
 
-Operations & coordination
+**Bachelor of Commerce (B.Com)**  
+Madras Christian College, Chennai · 2025–Present
 
-- Contribute to operational improvements and AI-assisted workflows.
-- Supported approximately 5–10 events.
-- Coordinated across approximately 3–5 teams.
+**Class XII · CBSE · 95%**  
+Sreevatsa Viswasanthi Vidyalaya, Chennai · 2025
 
-What this taught me: Product execution is not just about features. It involves aligning stakeholders, people, processes, timelines and real-world needs.
+## 🎯 What I'm working towards
 
----
+I'm interested in Product Management roles and learning opportunities that bring together business objectives, user needs and technical possibilities.
 
-🧰 My Toolkit
-
-<div align="center">Development & Digital Building
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,python,nodejs,git,github,vercel" /><br/><br/>
-
-AI & Automation
-
-<img src="https://img.shields.io/badge/Claude-AI%20Assisted%20Development-D97757?style=for-the-badge&logo=anthropic" />
-<img src="https://img.shields.io/badge/Gemini-AI%20Workflows-4285F4?style=for-the-badge&logo=google" />
-<img src="https://img.shields.io/badge/ChatGPT-AI%20Experimentation-10A37F?style=for-the-badge&logo=openai" />
-<img src="https://img.shields.io/badge/MCP-Exploration-0F766E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/APIs-Integration%20Fundamentals-2563EB?style=for-the-badge" /></div>Product and business capabilities
-
-- Problem framing and product discovery
-- Market research and value propositions
-- User journeys and workflow mapping
-- Business models and pricing considerations
-- Stakeholder and operations coordination
-- AI-enabled workflow architecture
-- Product requirements and feature direction
-
-I distinguish between technologies I've experimented with, concepts I've designed and capabilities I've validated through execution. I'm continuously learning and improving.
+Areas I want to keep developing:
+- Product discovery and strategy
+- Requirements definition and prioritisation
+- AI-enabled product development
+- Business process automation
+- Go-to-market thinking
+- Data-informed product decisions
 
 ---
 
-🎓 Education
+<div align="center">
 
-Bachelor of Commerce (B.Com)
-Madras Christian College, Chennai | 2025 – Present
+### 🤝 Let's connect
 
-Class XII – CBSE | 95%
-Sreevatsa Viswasanthi Vidyalaya, Chennai | 2025
+<a href="https://www.linkedin.com/in/sarveshwar-m-s-171b23304/"><img src="https://img.shields.io/badge/LinkedIn-Sarveshwar%20M%20S-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile" /></a>
+<a href="mailto:sarvesh260207@gmail.com"><img src="https://img.shields.io/badge/Email-sarvesh260207%40gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email Sarveshwar" /></a>
 
-My academic foundation in commerce informs how I approach markets, costs, business models and product feasibility.
+**Understand the problem. Shape the product. Build what matters.**
 
----
-
-📊 GitHub Activity
-
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=sarvesh260207-sketch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarvesh260207-sketch&layout=compact&theme=tokyonight&hide_border=true" /><br/><img src="https://github-readme-activity-graph.vercel.app/graph?username=sarvesh260207-sketch&theme=tokyo-night&hide_border=true&area=true" width="100%" /></div>---
-
-🎯 What I'm Working Towards
-
-My goal is to grow into a Product Manager who can bridge business objectives, user needs and technical possibilities.
-
-I'm particularly interested in:
-
-- Product discovery and strategy.
-- AI-enabled product development.
-- Business process automation.
-- Requirements definition and prioritisation.
-- Go-to-market strategy.
-- Data-informed product decisions.
-
-I'm interested in building products that solve meaningful problems, not just products that look impressive.
-
----
-
-<div align="center">🤝 Let's Connect
-
-Have an interesting product idea, business problem or technology experiment? I'd love to connect.
-
-<a href="https://www.linkedin.com/in/sarveshwar-m-s-171b23304/">
-<img src="https://img.shields.io/badge/LinkedIn-Sarveshwar%20M%20S-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:sarvesh260207@gmail.com">
-<img src="https://img.shields.io/badge/Email-sarvesh260207%40gmail.com-EA4335?style=for-the-badge&logo=gmail" />
-</a>
-<a href="https://github.com/sarvesh260207-sketch">
-<img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github" />
-</a><br/><br/>
-
-Understand the problem. Define the product. Build what matters.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,40:123B5D,100:2563EB&height=120&section=footer" width="100%" /></div>
+</div>
