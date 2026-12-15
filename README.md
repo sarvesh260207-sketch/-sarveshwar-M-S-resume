@@ -27,11 +27,6 @@ I enjoy connecting the two: understanding why a problem matters, shaping a solut
 
 ## 🔎 How I approach product problems
 
-<div align="center">
-
-<img src="./assets/product-journey.svg" alt="Visual product journey: understand, discover, define, design, build, execute and improve, with a feedback loop" width="100%" />
-
-</div>
 
 This is a thinking framework, not a claim that every project has completed every stage. Some of my work is concept development; some is implementation; validation and measurable outcomes remain future work.
 
@@ -43,9 +38,6 @@ These projects explore different problems and product areas. They are presented 
 
 ### 🤖 Agent Xen — AI content logistics & social media automation
 
-<div align="center">
-<img src="./assets/agent-xen-workflow.svg" alt="Agent Xen visual workflow architecture showing Google Drive ingestion, media classification, image and video processing, AI content generation and social platform publishing" width="100%" />
-</div>
 
 **Problem:** Publishing across social platforms can involve repetitive uploads, writing, image creation, thumbnail preparation and metadata work.
 
@@ -60,9 +52,6 @@ These projects explore different problems and product areas. They are presented 
 
 ### 🛵 Zhoop — shared mobility & ride-sharing concept
 
-<div align="center">
-<img src="./assets/project-zhoop.svg" alt="Zhoop shared mobility project icon" width="112" />
-</div>
 
 A peer-to-peer commute cost-sharing concept focused on affordable, route-compatible shared travel.
 
@@ -76,9 +65,6 @@ A peer-to-peer commute cost-sharing concept focused on affordable, route-compati
 
 ### 💪 PusclePRO — convenient whole-food protein concept
 
-<div align="center">
-<img src="./assets/project-pusclepro.svg" alt="PusclePRO nutrition product icon" width="112" />
-</div>
 
 A whole-food protein product concept positioned around convenience, preparation time and affordability.
 
@@ -92,9 +78,6 @@ These are product proposition details; market demand and product outcomes still 
 
 ### 🧠 AI Career & Job-Readiness Platform — EdTech product concept
 
-<div align="center">
-<img src="./assets/project-skillbridge.svg" alt="AI career and skills project icon" width="112" />
-</div>
 
 An AI-assisted concept to help students connect career interests and existing skills with relevant job roles and employer requirements.
 
@@ -107,9 +90,6 @@ An AI-assisted concept to help students connect career interests and existing sk
 
 ### 👗 SriJ Fashion — digital retail experience
 
-<div align="center">
-<img src="./assets/project-srijfashion.svg" alt="SriJ Fashion boutique project icon" width="112" />
-</div>
 
 A boutique storefront project exploring digital brand presentation, product discovery, responsive design and customer experience.
 
@@ -117,9 +97,6 @@ A boutique storefront project exploring digital brand presentation, product disc
 
 ### 🍰 Yummy Cake Shop — local business website
 
-<div align="center">
-<img src="./assets/project-yummycakes.svg" alt="Yummy Cake Shop project icon" width="112" />
-</div>
 
 A digital storefront concept focused on product presentation, browsing and improving the online presence of a local cake business.
 
@@ -127,9 +104,6 @@ A digital storefront concept focused on product presentation, browsing and impro
 
 ### 🏙️ Street Rider India — interactive game experiment
 
-<div align="center">
-<img src="./assets/project-streetrider.svg" alt="Street Rider India game project icon" width="112" />
-</div>
 
 An interactive game-development experiment exploring gameplay and digital interaction.
 
@@ -137,9 +111,6 @@ An interactive game-development experiment exploring gameplay and digital intera
 
 ### 🖥️ Web Studio Chrompet — digital services concept
 
-<div align="center">
-<img src="./assets/project-webstudio.svg" alt="Web Studio Chrompet project icon" width="112" />
-</div>
 
 A digital-services project exploring how web experiences can help businesses strengthen their online presence.
 
